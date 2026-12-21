@@ -97,9 +97,6 @@ python3 -m unittest discover -s tests -v
 
 ## Limitations
 
-- The protocol and device tests pass against captured frames and a fake BLE
-  client, but the component has not been run against a real EGN400 relay in
-  this development environment.
 - Test and example data use demo values (address `02:00:00:00:00:01`, key
   `abc123`). Do not use these values with a real relay.
 - Local pairing depends on BlueZ and its D-Bus API. Pairing through an ESPHome
