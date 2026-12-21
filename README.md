@@ -1,4 +1,6 @@
-# Hager EGN400 Home Assistant custom component
+# Hager EGN400 Home Assistant custom component #
+
+## ! Unofficial, not affiliated with or endorsed by Hager Group. Hager is a trademark of its owner ! ## 
 
 This repository contains a Home Assistant custom component that controls a
 Hager EGN400 4-channel Bluetooth relay. It was built by reverse-engineering the
