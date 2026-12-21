@@ -98,7 +98,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 ## Limitations
-
+- Not confirmed on EGN 200
 - Test and example data use demo values (address `02:00:00:00:00:01`, key
   `abc123`). Do not use these values with a real relay.
 - Local pairing depends on BlueZ and its D-Bus API. Pairing through an ESPHome
