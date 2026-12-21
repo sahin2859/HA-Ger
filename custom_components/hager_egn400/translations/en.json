@@ -1,0 +1,50 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Hager EGN400 relay",
+        "description": "Enter the Bluetooth address and authentication key of your Hager EGN400 relay. Leave the key empty to generate a random 6-character key.",
+        "data": {
+          "address": "Bluetooth address",
+          "name": "Name",
+          "auth_key": "Authentication key (6 characters)"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Add {name}?",
+        "description": "A Hager Bluetooth device was found at {address}. Confirm its authentication key. Leave it empty to generate a random 6-character key.",
+        "data": {
+          "auth_key": "Authentication key (6 characters)"
+        }
+      }
+    },
+    "error": {
+      "invalid_address": "Enter a Bluetooth address like AA:BB:CC:DD:EE:FF.",
+      "invalid_auth_key": "The authentication key must be exactly 6 ASCII characters, for example abc123."
+    },
+    "abort": {
+      "already_configured": "This Hager EGN400 is already configured.",
+      "no_bluetooth_adapter": "No connectable Bluetooth adapter or Bluetooth proxy is available."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Hager EGN400 options",
+        "data": {
+          "auth_key": "Authentication key (6 characters)",
+          "channels": "Number of channels",
+          "poll_interval": "Poll interval (seconds)",
+          "physical_action_timeout": "Button press timeout (seconds)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth_key": "The authentication key must be exactly 6 ASCII characters.",
+      "invalid_channels": "Channels must be between 1 and 4.",
+      "invalid_poll_interval": "Poll interval must be between 5 and 3600 seconds.",
+      "invalid_timeout": "Button press timeout must be between 5 and 120 seconds."
+    }
+  }
+}
