@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.freebuff/
+*.apk
+*.log
+previousattempt.txt
+.DS_Store
